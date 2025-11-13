@@ -9,7 +9,7 @@ export default function FindYourStyle() {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url(/placeholder.svg?height=1080&width=1920&query=luxury%20sports%20car%20street%20racing)",
+          backgroundImage: "url(/Find-Your-Own.jpg)",
         }}
       />
       <div className="absolute inset-0 bg-gradient-to-r from-black via-black/50 to-transparent" />

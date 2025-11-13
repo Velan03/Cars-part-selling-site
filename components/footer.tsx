@@ -3,14 +3,24 @@
 import { Mail, MapPin, Phone, Facebook, Instagram, Twitter, Linkedin } from "lucide-react"
 
 export default function Footer() {
+  const handleScroll = (id: string) => {
+    const section = document.getElementById(id)
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" })
+    }
+  }
+
   return (
-    <footer className="bg-card border-t border-border">
+    <footer className="bg-card border-t border-border" id="contact">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
         {/* Main Footer */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2 mb-4">
+            <div
+              className="flex items-center gap-2 mb-4 cursor-pointer"
+              onClick={() => handleScroll("hero")}
+            >
               <div className="w-8 h-8 bg-primary rounded flex items-center justify-center text-primary-foreground font-bold">
                 A
               </div>
@@ -26,24 +36,36 @@ export default function Footer() {
             <h3 className="font-bold mb-4">Quick Links</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition">
+                <button
+                  onClick={() => handleScroll("hero")}
+                  className="text-muted-foreground hover:text-primary transition"
+                >
                   Home
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition">
+                <button
+                  onClick={() => handleScroll("featured")}
+                  className="text-muted-foreground hover:text-primary transition"
+                >
                   Shop
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition">
+                <button
+                  onClick={() => handleScroll("welcome")}
+                  className="text-muted-foreground hover:text-primary transition"
+                >
                   Categories
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition">
-                  Blog
-                </a>
+                <button
+                  onClick={() => handleScroll("about")}
+                  className="text-muted-foreground hover:text-primary transition"
+                >
+                  About
+                </button>
               </li>
             </ul>
           </div>
@@ -68,9 +90,12 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="#" className="text-muted-foreground hover:text-primary transition">
+                <button
+                  onClick={() => handleScroll("contact")}
+                  className="text-muted-foreground hover:text-primary transition"
+                >
                   Contact Us
-                </a>
+                </button>
               </li>
             </ul>
           </div>
@@ -93,7 +118,9 @@ export default function Footer() {
               </div>
               <div className="flex items-start gap-2">
                 <MapPin size={16} className="text-primary mt-0.5 flex-shrink-0" />
-                <p className="text-muted-foreground">123 Auto Lane, Motor City, MC 12345</p>
+                <p className="text-muted-foreground">
+                  123 Auto Lane, Motor City, MC 12345
+                </p>
               </div>
             </div>
           </div>

@@ -6,36 +6,36 @@ export default function FeaturedBrand() {
   const products = [
     {
       name: "Sport Wheel Classic",
-      price: 1599,
-      originalPrice: 1899,
+      price: '11,599',
+      originalPrice: '18,599',
       rating: 4.8,
       image: "/premium-car-wheel-alloy.jpg",
     },
     {
       name: "Performance Wheel Pro",
-      price: 1299,
-      originalPrice: 1599,
+      price: '12,099',
+      originalPrice: '15,599',
       rating: 4.9,
       image: "/black-racing-wheel-rim.jpg",
     },
     {
       name: "Elite Wheel Series",
-      price: 1499,
-      originalPrice: 1799,
+      price: '14,099',
+      originalPrice: '17,099',
       rating: 4.7,
       image: "/silver-alloy-wheel-rim.jpg",
     },
     {
       name: "Track Wheel Master",
-      price: 1249,
-      originalPrice: 1499,
+      price: '12,049',
+      originalPrice: '14,099',
       rating: 4.9,
       image: "/chrome-wheel-racing.jpg",
     },
     {
       name: "Custom Wheel Gold",
-      price: 1449,
-      originalPrice: 1699,
+      price: '14,049',
+      originalPrice: '16,099',
       rating: 4.8,
       image: "/gold-wheel-luxury.jpg",
     },
@@ -95,8 +95,8 @@ export default function FeaturedBrand() {
 
                 {/* Price */}
                 <div className="flex items-baseline gap-2 mb-4">
-                  <span className="text-2xl font-bold text-primary">${product.price}</span>
-                  <span className="text-lg text-muted-foreground line-through">${product.originalPrice}</span>
+                  <span className="text-2xl font-bold text-primary">₹{product.price}</span>
+                  <span className="text-lg text-muted-foreground line-through">₹{product.originalPrice}</span>
                 </div>
 
                 {/* Button */}
