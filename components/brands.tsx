@@ -2,14 +2,14 @@
 
 export default function Brands() {
   const brands = [
-    { name: "Toyota", logo: "/brands/toyota.png" },
-    { name: "Honda", logo: "/brands/honda.png" },
-    { name: "Ford", logo: "/brands/ford.png" },
-    { name: "BMW", logo: "/brands/bmw.png" },
-    { name: "Mercedes-Benz", logo: "/brands/mercedes.png" },
-    { name: "Audi", logo: "/brands/audi.png" },
-    { name: "Nissan", logo: "/brands/nissan.png" },
-    { name: "Hyundai", logo: "/brands/hyundai.png" },
+    { name: "Toyota", logo: "/brand/toyota.png" },
+    { name: "Honda", logo: "/brand/honda.png" },
+    { name: "Ford", logo: "/brand/ford.png" },
+    { name: "BMW", logo: "/brand/bmw.png" },
+    { name: "Mercedes-Benz", logo: "/brand/mercedes.png" },
+    { name: "Audi", logo: "/brand/audi.png" },
+    { name: "Nissan", logo: "/brand/nissan.png" },
+    { name: "Hyundai", logo: "/brand/hyundai.png" },
   ]
 
   return (

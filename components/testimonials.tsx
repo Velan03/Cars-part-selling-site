@@ -146,6 +146,7 @@ export default function Testimonials() {
           <div className="flex justify-center mt-8 gap-3">
             {testimonials.map((_, index) => (
               <button
+                title="v1"
                 key={index}
                 onClick={() => setCurrent(index)}
                 className={`w-3 h-3 rounded-full transition ${
